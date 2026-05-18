@@ -1,0 +1,314 @@
+#parent{
+    position: absolute;
+    height:100%;
+    width:100%;
+    background-color:black;
+    top:0;
+    left:0;
+}
+#son{
+    position: absolute;
+    bottom: 5%;
+    width:28%;
+    height:90%;
+    background-color:black;
+    left:35%;
+
+}
+#ac{
+    position: absolute;
+    background-color: #a5a5a5;
+    color: white;
+    top:20%;
+    left:1%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;
+}
+#ab{
+    position: absolute;
+    background-color: #a5a5a5;
+    color: white;
+    left:25%;
+    top:20%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;
+}
+#bc{
+   position: absolute;
+    background-color: #a5a5a5;
+    color: white;
+    top:20%;
+    left:49%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s; 
+}
+#dc{
+    position: absolute;
+    background-color:#ff9f0a;
+    color: white;
+    top:20%;
+    left:74%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s; 
+}
+
+#multiply{
+    position: absolute;
+    background-color:#ff9f0a;
+    color: white;
+    top:36%;
+    left:74%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s; 
+}
+#minus{
+    position: absolute;
+    background-color:#ff9f0a;
+    color: white;
+    top:52%;
+    left:74%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;  
+}
+#plus{
+   position: absolute;
+   background-color:#ff9f0a;
+   color: white;
+    top:68%;
+    left:74%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;    
+}
+#equal{
+     position: absolute;
+     background-color:#ff9f0a;
+     color: white;
+    top:84%;
+    left:74%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;    
+}
+#nine{
+    position: absolute;
+     background-color:#333333;
+     color: white;
+    top:36%;
+    left:49%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;  
+}
+#six{
+     position: absolute;
+      background-color:#333333;
+      color: white;
+    top:52%;
+    left:49%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s; 
+}
+#three{
+     position: absolute;
+      background-color:#333333;
+      color: white;
+    top:68%;
+    left:49%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s; 
+}
+#dot{
+     position: absolute;
+      background-color:#333333;
+      color: white;
+    top:84%;
+    left:49%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s; 
+}
+#eight{
+      position: absolute;
+       background-color:#333333;
+       color: white;
+    left:25%;
+    top:36%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;
+}
+#five{
+      position: absolute;
+       background-color:#333333;
+       color: white;
+    left:25%;
+    top:52%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;
+}
+#two{
+      position: absolute;
+       background-color:#333333;
+       color: white;
+    left:25%;
+    top:68%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;
+}
+#seven{
+     position: absolute;
+      background-color:#333333;
+      color: white;
+    top:36%;
+    left:1%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;
+}
+#four{
+     position: absolute;
+      background-color:#333333;
+      color: white;
+    top:52%;
+    left:1%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;
+}
+#one{
+     position: absolute;
+      background-color:#333333;
+      color: white;
+    top:68%;
+    left:1%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;
+}
+#zero{
+     position: absolute;
+      background-color:#333333;
+      color: white;
+    top:84%;
+    left:1%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;
+}
+  button:active{
+      transform:scale(0.95);
+      opacity:0.8;
+    }
+    #display{
+       width:93%;
+      height:100px;
+      color:white;
+      font-size:70px;
+      text-align:right;
+      border:none;
+      outline:none;
+      background:transparent;
+      padding:10px;
+      overflow:hidden;  
+    }
+    #del{
+       position: absolute;
+       background-color:#333333;
+       color: white;
+    left:25%;
+    top:84%;
+     width:70px;
+      height:70px;
+      border:none;
+      border-radius:50%;
+      font-size:30px;
+      cursor:pointer;
+      transition:0.15s;
+    }

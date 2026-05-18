@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="parent">   
+<div id="son">
+    <input type="text" id="display" value="0"> 
+<button id="ac" onclick="clearDisplay()">AC</button>
+<button id="ab" onclick="toggleSign()" >+/_</button>
+<button id="bc" onclick="digit('%')">%</button>
+<button id="dc" onclick="digit('/')">÷</button>
+<button id="multiply" onclick="digit('*')">×</button>
+<button id="minus"  onclick="digit('-')">−</button>
+<button id="plus"  onclick="digit('+')">+</button>
+<button id="equal"  onclick="calculate('=')">=</button>
+<button id="zero"  onclick="digit('0')">0</button>
+<button id="one"  onclick="digit('1')">1</button>
+<button id="two"  onclick="digit('2')">2</button>
+<button id="three"  onclick="digit('3')">3</button>
+<button id="four"  onclick="digit('4')">4</button>
+<button id="five"  onclick="digit('5')">5</button>
+<button id="six"  onclick="digit('6')">6</button>
+<button id="seven"  onclick="digit('7')">7</button>
+<button id="eight"  onclick="digit('8')">8</button>
+<button id="nine"  onclick="digit('9')">9</button>
+<button id="dot"  onclick="digit('.')">.</button>
+<button id="del" onclick="cancel('Del')">Del</button>
+</div>
+    </div>
+</body>
+</html>
